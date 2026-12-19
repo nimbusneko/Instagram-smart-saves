@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Instagram Smart Saves | Discovery</title>
+    <link rel="stylesheet" href="assets/discovery.css" />
+  </head>
+  <body>
+    <header>
+      <div class="eyebrow">Independent PM portfolio · Sprint 02</div>
+      <h1>Instagram Smart Saves discovery lab</h1>
+      <p>
+        Record the current workflow and try an early Instagram Smart Saves
+        prototype.
+      </p>
+    </header>
+    <main class="wrap">
+      <nav aria-label="Research sections">
+        <button data-tab="audit" aria-selected="true">
+          01 · Native baseline</button
+        ><button data-tab="saves" aria-selected="false">02 · Smart Saves</button
+        ><button data-tab="records" aria-selected="false">
+          03 · Research log
+        </button>
+      </nav>
+      <section id="audit">
+        <div class="grid">
+          <div class="card">
+            <span class="pill">Real application · moderator entry</span>
+            <h2 style="margin-top: 10px">Record the existing workflow</h2>
+            <p class="muted">
+              Run the task on the actual app, not this page. Use a participant
+              code (e.g. P01), record the device and app version, and capture
+              what happens without coaching.
+            </p>
+            <form id="auditForm">
+              <div class="fields">
+                <div>
+                  <label for="participant">Participant code</label
+                  ><input
+                    id="participant"
+                    required
+                    placeholder="P01"
+                    maxlength="40"
+                  />
+                </div>
+                <div>
+                  <label for="platform">Product</label
+                  ><select id="platform">
+                    <option value="Instagram">Instagram</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="device">Device / operating system</label
+                  ><input
+                    id="device"
+                    required
+                    placeholder="Android 16 / device model"
+                  />
+                </div>
+                <div>
+                  <label for="version">App version / browser</label
+                  ><input
+                    id="version"
+                    required
+                    placeholder="Version or browser"
+                  />
+                </div>
+              </div>
+              <div class="callout" id="nativeTask"></div>
+              <div class="stats">
+                <div>
+                  <small>Task timer (s)</small>
+                  <div class="metric" id="clock">0.0</div>
+                </div>
+                <div>
+                  <small>Interactions</small>
+                  <div class="metric" id="clicks">0</div>
+                </div>
+                <div>
+                  <small>Errors</small>
+                  <div class="metric" id="errors">0</div>
+                </div>
+              </div>
+              <div class="row">
+                <button type="button" id="start" class="primary">
+                  Start timer</button
+                ><button type="button" id="stop" disabled>Stop</button
+                ><button type="button" id="interaction">+ Interaction</button
+                ><button type="button" id="error">+ Error</button
+                ><button type="button" id="resetAudit">Reset timer</button>
+              </div>
+              <div class="fields">
+                <div>
+                  <label for="outcome">Task outcome</label
+                  ><select id="outcome" required>
+                    <option value="">Select outcome</option>
+                    <option>Complete</option>
+                    <option>Partial</option>
+                    <option>Failed</option>
+                    <option>Not available</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="ease">Ease (1 difficult – 5 easy)</label
+                  ><select id="ease" required>
+                    <option value="">Select rating</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                  </select>
+                </div>
+              </div>
+              <label for="notes">Actual outcome, workaround and errors</label
+              ><textarea
+                id="notes"
+                required
+                placeholder="Describe the actual sequence, outcome and errors."
+              ></textarea
+              ><label class="collection"
+                ><input type="checkbox" id="consent" required /> Participant
+                agreed to anonymized observation and recording of these
+                metrics.</label
+              ><button class="primary formfoot" type="submit">
+                Save native observation
+              </button>
+              <div class="notice" id="auditNotice" role="status"></div>
+            </form>
+          </div>
+          <div>
+            <div class="card">
+              <h3>Moderation protocol</h3>
+              <p>
+                Read the task aloud. Start the timer when the participant begins
+                and stop once they finish or reach 120 seconds. Count
+                intentional taps, gestures or keyboard actions. Count wrong
+                seeks, accidental unsaves and missing memberships as errors.
+              </p>
+              <p class="muted">
+                Use the same device class and equivalent content in each
+                condition. Counterbalance order across participants. Do not
+                treat a timeout as success.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Evidence to capture</h3>
+              <p>
+                <strong>Instagram:</strong> whether each collection contains the
+                post, whether removing one membership preserves the others, and
+                whether feed and Reel workflows differ.
+              </p>
+              <p class="muted">
+                Do not capture names, handles or private content. This lab
+                stores entries locally and does not upload them.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="saves" hidden>
+        <div class="grid">
+          <div class="card">
+            <div class="split">
+              <span class="pill">Concept B · interactive MVP</span
+              ><small>Fictional post and collections</small>
+            </div>
+            <h2 style="margin-top: 10px">Smart Saves</h2>
+            <p class="muted">
+              Keep one-tap saving separate from organizing across collections.
+            </p>
+            <div class="post">
+              <div class="postart">
+                <div class="eyebrow">Field notes / 024</div>
+                <strong>Designing a quieter interface</strong
+                ><span>Typography · composition · visual systems</span>
+              </div>
+              <div class="postbody">
+                <div class="split">
+                  <strong>studio.notes · Example post</strong
+                  ><button id="quickSave" aria-pressed="false">☆ Save</button>
+                </div>
+                <p class="muted">
+                  A reference relevant to more than one project.
+                </p>
+                <div class="row">
+                  <button id="manage" class="primary">Manage collections</button
+                  ><button id="undo" disabled>Undo last change</button>
+                </div>
+                <div class="notice" id="saveStatus" role="status">
+                  Not saved.
+                </div>
+              </div>
+            </div>
+            <div id="picker" class="picker" hidden>
+              <div class="split">
+                <h3>Save to collections</h3>
+                <button id="closePicker" aria-label="Cancel collection changes">
+                  Cancel
+                </button>
+              </div>
+              <label for="search">Find a collection</label
+              ><input id="search" placeholder="Search collection names" />
+              <div id="collectionList"></div>
+              <div class="row" style="margin-top: 10px">
+                <input
+                  id="newName"
+                  placeholder="New private collection"
+                  style="flex: 1; width: auto"
+                  maxlength="45"
+                  aria-label="New collection name"
+                /><button id="addCollection">Add</button>
+              </div>
+              <button id="confirmCollections" class="primary formfoot">
+                Apply changes
+              </button>
+            </div>
+            <h3 style="margin-top: 16px">Current membership</h3>
+            <div id="memberships" class="callout">None</div>
+            <div class="stats">
+              <div>
+                <small>Memberships</small>
+                <div class="metric" id="memberCount">0</div>
+              </div>
+              <div>
+                <small>Task time (s)</small>
+                <div class="metric" id="saveTime">0.0</div>
+              </div>
+              <div>
+                <small>Control actions</small>
+                <div class="metric" id="saveActions">0</div>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Test task · S01</h3>
+            <p>
+              Save the example post into
+              <strong>Design Inspiration, Portfolio Ideas and Typography</strong
+              >. Then remove it from Typography only, preserving the other two
+              memberships and All Saved.
+            </p>
+            <button id="beginSaveTest" class="primary">
+              Begin observed task</button
+            ><button id="finishSaveTest">Finish task</button>
+            <p class="muted" id="saveResult">Not started.</p>
+            <form id="saveForm">
+              <label for="savePid">Participant code</label
+              ><input id="savePid" required placeholder="P01" /><label
+                for="saveEase"
+                >Ease rating</label
+              ><select id="saveEase" required>
+                <option value="">Select</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option></select
+              ><label for="saveNotes">Moderator notes (optional)</label
+              ><textarea id="saveNotes"></textarea
+              ><label class="collection"
+                ><input type="checkbox" required /> Consent to anonymized
+                observation.</label
+              ><button class="primary formfoot" id="saveSave" disabled>
+                Save prototype observation
+              </button>
+            </form>
+            <div class="notice" id="saveSaved" role="status"></div>
+            <div class="callout">
+              <strong>Scope:</strong> Private collections only. No live
+              Instagram connection, shared collections or account data.
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="records" hidden>
+        <div class="card">
+          <div class="split">
+            <div>
+              <h2>Research log</h2>
+              <p class="muted">
+                Local observations only. Export after every session; browser
+                storage may be cleared.
+              </p>
+            </div>
+            <button class="primary" id="export">Export CSV</button>
+          </div>
+          <div class="stats">
+            <div>
+              <small>Total records</small>
+              <div class="metric" id="total">0</div>
+            </div>
+            <div>
+              <small>Native</small>
+              <div class="metric" id="nativeCount">0</div>
+            </div>
+            <div>
+              <small>Prototype</small>
+              <div class="metric" id="protoCount">0</div>
+            </div>
+          </div>
+          <div class="tablewrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Participant</th>
+                  <th>Product</th>
+                  <th>Condition</th>
+                  <th>Time (s)</th>
+                  <th>Actions</th>
+                  <th>Errors</th>
+                  <th>Outcome</th>
+                  <th>Ease</th>
+                  <th>Notes</th>
+                </tr>
+              </thead>
+              <tbody id="logRows"></tbody>
+            </table>
+          </div>
+          <button id="clearLog" class="danger formfoot">Clear local log</button>
+          <div class="notice" id="logNotice" role="status"></div>
+        </div>
+      </section>
+      <footer>
+        Independent study. Use anonymous participant codes and keep all session
+        exports private.
+      </footer>
+    </main>
+    <script src="assets/discovery.js"></script>
+  </body>
+</html>

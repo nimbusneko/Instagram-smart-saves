@@ -1,0 +1,11 @@
+*.log
+*.csv
+*.sqlite*
+*.db
+*.json
+*.zip
+.env*
+__pycache__/
+.DS_Store
+~$*
+research-data/

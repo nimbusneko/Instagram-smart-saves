@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Instagram Smart Saves | Study</title>
+    <link rel="stylesheet" href="assets/study.css" />
+  </head>
+  <body>
+    <svg aria-hidden="true" width="0" height="0" style="position: absolute">
+      <defs>
+        <symbol id="ico-settings" viewbox="0 0 24 24">
+          <path
+            d="M10 3h4l.7 2.5 2 .9 2.4-1.2 2 3.5-1.8 1.8v3l1.8 1.8-2 3.5-2.4-1.2-2 .9L14 21h-4l-.7-2.5-2-.9-2.4 1.2-2-3.5 1.8-1.8v-3L2.9 8.7l2-3.5 2.4 1.2 2-.9z"
+          ></path>
+          <circle cx="12" cy="12" r="3"></circle>
+        </symbol>
+        <symbol id="ico-search" viewbox="0 0 24 24">
+          <circle cx="10.8" cy="10.8" r="6.7"></circle>
+          <path d="m16 16 5 5"></path>
+        </symbol>
+        <symbol id="ico-play" viewbox="0 0 24 24">
+          <path d="m8 4 13 8-13 8z"></path>
+        </symbol>
+        <symbol id="ico-pause" viewbox="0 0 24 24">
+          <path d="M9 5v14M15 5v14" stroke-width="3"></path>
+        </symbol>
+        <symbol id="ico-repeat" viewbox="0 0 24 24">
+          <path
+            d="m17 2 4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4m14-1v2a3 3 0 0 1-3 3H3"
+          ></path>
+        </symbol>
+        <symbol id="ico-close" viewbox="0 0 24 24">
+          <path d="m6 6 12 12M18 6 6 18"></path>
+        </symbol>
+        <symbol id="ico-chevron" viewbox="0 0 24 24">
+          <path d="m9 5 7 7-7 7"></path>
+        </symbol>
+        <symbol id="ico-home" viewbox="0 0 24 24">
+          <path d="m3 10 9-7 9 7v11h-6v-7H9v7H3z"></path>
+        </symbol>
+        <symbol id="ico-bookmark" viewbox="0 0 24 24">
+          <path d="M5 3h14v18l-7-5-7 5z"></path>
+        </symbol>
+        <symbol id="ico-heart" viewbox="0 0 24 24">
+          <path
+            d="M12 20 3.8 12a5.1 5.1 0 0 1 7.2-7.2l1 1 1-1a5.1 5.1 0 0 1 7.2 7.2z"
+          ></path>
+        </symbol>
+        <symbol id="ico-comment" viewbox="0 0 24 24">
+          <path
+            d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.4-4.8A9 9 0 1 1 21 11.5z"
+          ></path>
+        </symbol>
+        <symbol id="ico-send" viewbox="0 0 24 24">
+          <path d="m3 3 18 8-8 10-2-8zM11 13 21 11"></path>
+        </symbol>
+        <symbol id="ico-more" viewbox="0 0 24 24">
+          <circle cx="5" cy="12" r="1"></circle>
+          <circle cx="12" cy="12" r="1"></circle>
+          <circle cx="19" cy="12" r="1"></circle>
+        </symbol>
+        <symbol id="ico-plus" viewbox="0 0 24 24">
+          <path d="M12 4v16M4 12h16"></path>
+        </symbol>
+        <symbol id="ico-volume" viewbox="0 0 24 24">
+          <path
+            d="M3 9h4l5-5v16l-5-5H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"
+          ></path>
+        </symbol>
+        <symbol id="ico-expand" viewbox="0 0 24 24">
+          <path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"></path>
+        </symbol>
+        <symbol id="ico-user" viewbox="0 0 24 24">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4 21v-2a8 8 0 0 1 16 0v2"></path>
+        </symbol>
+        <symbol id="ico-videoIcon" viewbox="0 0 24 24">
+          <rect x="3" y="4" width="18" height="16" rx="3"></rect>
+          <path d="m10 8 6 4-6 4z"></path>
+        </symbol>
+        <symbol id="ico-check" viewbox="0 0 24 24">
+          <path d="m4 12 5 5L20 6"></path>
+        </symbol>
+      </defs>
+    </svg>
+    <section class="study" id="studySetup">
+      <div class="eyebrow">SPRINT 05–06 / MODERATED RESEARCH</div>
+      <h2>Instagram Smart Saves · Usability lab</h2>
+      <p>
+        Compare two simulated workflows using identical content. The control
+        approximates one possible workflow. Use anonymous codes and choose QA
+        for practice runs.
+      </p>
+      <div class="studygrid">
+        <label
+          >Participant code<input
+            id="pcode"
+            placeholder="P01"
+            maxlength="30" /></label
+        ><label hidden="hidden"
+          >Product<select id="trialProduct">
+            <option value="Instagram">Instagram</option>
+          </select></label
+        ><label
+          >Condition<select id="trialArm">
+            <option value="control">Control model</option>
+            <option value="feature">Proposed feature</option>
+          </select></label
+        ><label
+          >Trial order<select id="trialOrder">
+            <option value="1">First</option>
+            <option value="2">Second</option>
+          </select></label
+        ><label
+          >Data class<select id="dataClass">
+            <option value="human">Consented human</option>
+            <option value="qa">QA / synthetic</option>
+          </select></label
+        >
+      </div>
+      <label class="check"
+        ><input id="consent" type="checkbox" /> Participant consent obtained
+        (required for human data)</label
+      ><button id="startTrial">Start measured task</button
+      ><button class="alt" id="abortTrial" disabled>
+        Abort / discard trial
+      </button>
+      <div class="statusline" id="trialStatus" role="status">
+        No trial running. Assign roughly equal numbers to control-first and
+        feature-first; use one attempt per condition.
+      </div>
+      <div class="stats">
+        <div>Elapsed seconds<b id="mTime">—</b></div>
+        <div>Control actions<b id="mActions">—</b></div>
+        <div>Progress<b id="mProgress">—</b></div>
+      </div>
+      <p id="trialInstruction">Choose the condition and start the task.</p>
+      <button id="endTiming" disabled>End timed task</button>
+      <div class="studygrid">
+        <label
+          >Observed errors (moderator)<input
+            type="number"
+            min="0"
+            step="1"
+            value="0"
+            id="mErrors" /></label
+        ><label
+          >Critical error?<select id="mCritical">
+            <option value="0">No</option>
+            <option value="1">Yes</option>
+          </select></label
+        ><label
+          >Ease rating (participant)<select id="mEase">
+            <option value="">Not answered</option>
+            <option value="1">1 — Very difficult</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5 — Very easy</option>
+          </select></label
+        ><label
+          >Notes (no personal info)<input id="mNotes" maxlength="300"
+        /></label>
+      </div>
+      <button id="finishTrial" disabled>Finish &amp; record trial</button>
+      <p class="muted">
+        Ending the task before the required state is reached records a failed
+        attempt, not a success. One completed pair per participant/product is
+        used in the dashboard.
+      </p>
+    </section>
+    <main class="shell">
+      <header class="top">
+        <div>
+          <div class="eyebrow">Anshu Meshram · Product portfolio</div>
+          <strong>Independent product prototype</strong>
+        </div>
+        <span class="badge">Independent concept · v0.2</span>
+      </header>
+      <div class="grid">
+        <aside class="side">
+          <div class="eyebrow">Interactive design review</div>
+          <h1>Smart Saves</h1>
+          <p>
+            Organize a reference across private collections without losing your
+            bookmark.
+          </p>
+          <p class="note">
+            Independent Instagram concept with fictional content. Unrelated
+            navigation is illustrative.
+          </p>
+          <p>
+            <a href="index.html" style="color: inherit; margin-right: 10px"
+              >Case study</a
+            ><a href="prototype.html" style="color: inherit; margin-right: 10px"
+              >Prototype</a
+            ><a href="study.html" style="color: inherit; margin-right: 10px"
+              >Study</a
+            >
+          </p>
+        </aside>
+        <section class="phone" aria-label="Mobile prototype">
+          <section id="ig" class="app ig">
+            <div class="status">
+              <span>9:41</span><span class="signals">▮▮▮ ▰</span>
+            </div>
+            <div class="apphead">
+              <div class="wordmark igword">Instagram</div>
+              <span
+                ><svg><use href="#ico-heart"></use></svg>  <svg>
+                  <use href="#ico-send"></use></svg
+              ></span>
+            </div>
+            <div class="content" id="igFeed">
+              <div class="stories">
+                <div class="story">
+                  <div class="ring">
+                    <div class="avatar" style="background: #d9d4ca">Y</div>
+                  </div>
+                  Your story
+                </div>
+                <div class="story">
+                  <div class="ring">
+                    <div class="avatar" style="background: #e7cbb7">A</div>
+                  </div>
+                  arjun
+                </div>
+                <div class="story">
+                  <div class="ring">
+                    <div class="avatar" style="background: #b7c5d3">M</div>
+                  </div>
+                  mira
+                </div>
+                <div class="story">
+                  <div class="ring">
+                    <div class="avatar" style="background: #c3cbb4">N</div>
+                  </div>
+                  notes
+                </div>
+                <div class="story">
+                  <div class="ring">
+                    <div class="avatar" style="background: #e3d0e3">S</div>
+                  </div>
+                  studio
+                </div>
+              </div>
+              <div class="posthead">
+                <div class="avatar" style="background: #263c32; color: #fff">
+                  f.
+                </div>
+                <div>
+                  <strong>formandfield</strong>
+                  <div class="muted">Original concept post</div>
+                </div>
+                <button class="iconbtn" id="postMenu" aria-label="Post options">
+                  <svg><use href="#ico-more"></use></svg>
+                </button>
+              </div>
+              <div
+                class="art"
+                role="img"
+                aria-label="Fictional editorial typography poster, titled The shape of quiet"
+              >
+                <small>FORM &amp; FIELD / 012</small>
+                <div class="title">The shape<br />of quiet.</div>
+                <div class="artfooter">
+                  STUDIES IN TYPE AND SPACE<br />VOLUME 01 — 2026
+                </div>
+              </div>
+              <div class="postactions">
+                <span class="iconbtn"
+                  ><svg><use href="#ico-heart"></use></svg></span
+                ><span class="iconbtn"
+                  ><svg><use href="#ico-comment"></use></svg></span
+                ><span class="iconbtn"
+                  ><svg><use href="#ico-send"></use></svg></span
+                ><span class="spacer"></span
+                ><button
+                  id="bookmark"
+                  class="iconbtn bookmark"
+                  aria-label="Save post"
+                  aria-pressed="false"
+                >
+                  <svg><use href="#ico-bookmark"></use></svg>
+                </button>
+              </div>
+              <div class="caption">
+                <p>
+                  <strong>formandfield</strong> A little room for stillness.
+                  Editorial type study no. 12.
+                </p>
+                <p class="muted">Illustrative post · Not live content</p>
+              </div>
+              <button class="manage" id="manage" hidden>
+                Manage collections <svg><use href="#ico-chevron"></use></svg>
+              </button>
+            </div>
+            <div class="content savedview" id="igSaved" hidden></div>
+            <nav class="nav">
+              <button id="feedNav" aria-label="Feed">
+                <svg><use href="#ico-home"></use></svg></button
+              ><span
+                ><svg><use href="#ico-search"></use></svg></span
+              ><span
+                ><svg><use href="#ico-videoIcon"></use></svg></span
+              ><span
+                ><svg><use href="#ico-send"></use></svg></span
+              ><button id="savedNav" aria-label="View saved posts">
+                <svg><use href="#ico-bookmark"></use></svg>Saved
+              </button>
+            </nav>
+            <div class="homebar"></div>
+            <div class="overlay" id="igOverlay" hidden>
+              <section
+                class="sheet"
+                id="igSheet"
+                role="dialog"
+                aria-modal="true"
+                aria-label="Save to collections"
+              ></section>
+            </div>
+            <div class="toast" id="igToast" hidden>
+              <span role="status"></span><button id="toastUndo">Undo</button
+              ><button id="toastDismiss" aria-label="Dismiss message">✕</button>
+            </div>
+          </section>
+        </section>
+        <aside class="rail">
+          <div>
+            <div class="eyebrow">Try the intended flow</div>
+            <h2 id="taskTitle">Organize a saved post</h2>
+            <ol class="steps" id="taskSteps">
+              <li>Bookmark the post and open Manage collections.</li>
+              <li>
+                Select Design Inspiration, Portfolio Ideas and Typography. Tap
+                Done.
+              </li>
+              <li>Remove Typography and check Saved.</li>
+            </ol>
+            <div class="eyebrow">Live prototype state</div>
+            <div class="readout" id="readout" aria-live="polite"></div>
+          </div>
+          <div>
+            <hr />
+            <div class="eyebrow">Review controls</div>
+            <p>
+              Use the failure simulation to check recovery. These are test
+              controls, not part of the proposed product.
+            </p>
+            <button id="failureBtn">Fail next membership save</button
+            ><button id="resetBtn">Reset current concept</button>
+            <p>Use the separate study page to log trials.</p>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <section class="study" id="analysis">
+      <div class="eyebrow">SPRINT 06 / PRODUCT ANALYTICS</div>
+      <h2>Research results</h2>
+      <p>
+        Human results only in KPI panels; QA fixtures are excluded. Empty means
+        no evidence yet. Paired effect uses only participants completing both
+        conditions; efficiency is shown only for pairs that succeeded in both
+        arms.
+      </p>
+      <div id="kpis"></div>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Participant</th>
+              <th>Product</th>
+              <th>Condition</th>
+              <th>Class</th>
+              <th>Outcome</th>
+              <th>Seconds</th>
+              <th>Actions</th>
+              <th>Errors</th>
+              <th>Critical</th>
+            </tr>
+          </thead>
+          <tbody id="trialRows"></tbody>
+        </table>
+      </div>
+      <button id="exportTrials">Export trials CSV</button
+      ><button id="exportEvents">Export events CSV</button
+      ><button class="alt" id="backup">Download JSON backup</button
+      ><label
+        >Merge backup JSON<input type="file" accept=".json" id="importBackup"
+      /></label>
+      <p id="dataNotice" role="status">
+        Records are kept locally in this browser where supported. Back up before
+        closing.
+      </p>
+    </section>
+    <script src="assets/study.js"></script>
+  </body>
+</html>

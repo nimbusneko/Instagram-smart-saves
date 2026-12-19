@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Instagram Smart Saves | Case study</title>
+    <link rel="stylesheet" href="assets/index.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <nav>
+          <a href="#top">ANSHU MESHRAM / PRODUCT PORTFOLIO</a>
+          <div>
+            <a href="#instagram">Smart Saves</a
+            ><a href="#measurement">Measurement</a
+            ><a href="#deliverables">Artifacts</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap" id="top">
+      <div class="hero">
+        <div>
+          <div class="eyebrow">
+            Independent product case study / Anshu Meshram
+          </div>
+          <h1>Instagram Smart Saves</h1>
+          <p class="lead">
+            Can a designer save a reference to several collections, then change
+            one membership without losing the others?
+          </p>
+          <a class="btn" href="prototype.html">Try the prototype ↗</a
+          ><a class="btn secondary" href="study.html">Open research lab ↗</a>
+        </div>
+        <aside class="status">
+          <div class="eyebrow">Current decision</div>
+          <h3 style="margin-top: 10px">Test with target users</h3>
+          <p class="small">
+            The prototype and analysis tools are ready. Native app audits and
+            participant research are pending.
+          </p>
+        </aside>
+      </div>
+      <section class="section" id="instagram">
+        <div class="case">
+          <div>
+            <div class="eyebrow">Workflow optimization</div>
+            <h2>Instagram<br />Smart Saves</h2>
+            <p class="lead">
+              Make collection memberships explicit without slowing down quick
+              bookmarking.
+            </p>
+            <div class="kpi">
+              <div>
+                <strong>3 → 2</strong
+                ><span class="small">Collection test journey</span>
+              </div>
+              <div>
+                <strong>10 / 10</strong
+                ><span class="small">QA actions, control / feature</span>
+              </div>
+              <div>
+                <strong>—</strong
+                ><span class="small">Human lift not measured</span>
+              </div>
+            </div>
+            <h3>Discovery &amp; evidence</h3>
+            <p>
+              People collect creative references that span multiple topics.
+              Historical instructions describe multiple memberships; public
+              reports describe inconsistent picker behavior, repeated
+              interactions and unintended unsaves. The opportunity is a
+              reliability and interaction question, not a claim of inventing
+              multi-collection support. A cross-client native audit is
+              essential.
+            </p>
+            <p class="small">
+              Evidence:
+              <a
+                href="https://www.socialmediaexaminer.com/instagram-collections-how-to-create/"
+                >Historical collections guidance</a
+              >
+              ·
+              <a
+                href="https://minter.io/blog/how-to-organise-saved-instagram-posts-into-collections/"
+                >2026 collection guide</a
+              >
+              ·
+              <a
+                href="https://www.reddit.com/r/Instagram/comments/1xpt1zk/not_being_able_to_save_a_post_in_multiple_folders/"
+                >User report of picker closure</a
+              >. Anecdotes are self-selected, not prevalence.
+            </p>
+            <div class="grid2">
+              <div class="card">
+                <h3>Target user &amp; job</h3>
+                <p>
+                  Frequent savers, creatives and students. When a reference
+                  belongs in multiple projects, assign and revise memberships
+                  reliably so it can be retrieved in any relevant context.
+                </p>
+              </div>
+              <div class="card">
+                <h3>Alternatives considered</h3>
+                <p>
+                  Preserve quick-save; audit and fix a possible regression
+                  first. Compare one-at-a-time picker, explicit multi-select and
+                  undo-based auto-commit. Defer tags, AI and bulk organization.
+                </p>
+              </div>
+            </div>
+            <h3>Product solution</h3>
+            <div class="flow">
+              <span>Quick save</span><b>→</b><span>Manage</span><b>→</b
+              ><span>Select memberships</span><b>→</b><span>Done</span><b>→</b
+              ><span>Verify / undo</span>
+            </div>
+            <p>
+              Private collections only. Separate global bookmark state from
+              many-to-many collection edges. A draft is not a committed change;
+              cancel preserves prior membership, retry keeps draft, and explicit
+              global unsave removes all memberships. Removing one edge preserves
+              other edges and All Saved.
+            </p>
+            <div class="callout warn">
+              <b>What the prototype challenged:</b> automated QA of the matched
+              three-add/one-remove task required 10 counted actions in both the
+              one-change control model and batch-confirm treatment. Batch
+              confirmation can consume the taps saved by fewer picker openings.
+              This is a genuine negative result for this particular scripted
+              task, not human evidence. Test reliability, clarity and larger
+              overlap workloads before asserting efficiency.
+            </div>
+            <h3>Success framework</h3>
+            <p>
+              Primary pilot outcome: 7-day saved-content revisit rate among
+              eligible assigned users. Diagnostics: multi-membership completion,
+              errors, retries and undo. Guardrails: quick-save latency and
+              completion, accidental unsaves/data loss, privacy. If actual
+              behavior proves to be a bug, recommend repair rather than
+              redesign.
+            </p>
+            <p>
+              <a class="btn secondary" href="docs/requirements.docx">Read PRD</a
+              ><a class="btn secondary" href="study.html">Run matched task</a>
+            </p>
+          </div>
+          <aside class="case-media">
+            <img
+              src="assets/smart-saves.png"
+              alt="Instagram concept phone showing the multi-select collection picker with three selected collections"
+            />
+            <p class="small">
+              Actual browser prototype capture · fictional content · unofficial
+              design
+            </p>
+          </aside>
+        </div>
+      </section>
+      <section class="section" id="measurement">
+        <div class="eyebrow">Product analytics and experimentation</div>
+        <h2>From concepts to decisions.</h2>
+        <p class="lead">
+          Measure task success before claiming impact. Separate a scripted QA
+          pass, descriptive usability evidence and a randomized production
+          experiment.
+        </p>
+        <div class="grid2">
+          <div class="card">
+            <h3>Discovery gate</h3>
+            <p>
+              Audit actual apps; interview 8–10 target users and survey 50–100
+              screened respondents per project. Proposed thresholds: ≥40% weekly
+              intent, ≥50% moderate/severe friction among affected respondents,
+              ≥4 independent interviews corroborate.
+            </p>
+            <span class="tag pending">PENDING HUMAN EVIDENCE</span>
+          </div>
+          <div class="card">
+            <h3>Usability gate</h3>
+            <p>
+              5–8 participants per feature with counterbalanced matched
+              control/treatment order. ≥5 pairs, ≥80% feature completion, ≥30%
+              median paired action reduction among both-success pairs and zero
+              observed feature critical errors. Revisit if it fails.
+            </p>
+            <span class="tag pending">TEST INFRASTRUCTURE READY</span>
+          </div>
+        </div>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Measurement</th>
+                <th>Instagram</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Primary</td>
+                <td>
+                  Eligible users revisiting saved content in 7 days / eligible
+                  assigned users
+                </td>
+              </tr>
+              <tr>
+                <td>Guardrails</td>
+                <td>
+                  Quick-save completion/latency, accidental unsaves, privacy,
+                  commit errors
+                </td>
+              </tr>
+              <tr>
+                <td>Experiment</td>
+                <td>
+                  User-level randomized, intention-to-treat, shared eligibility
+                  and outcome definition, fixed observation window,
+                  pre-registered MDE and stop criteria. No production experiment
+                  has run.
+                </td>
+              </tr>
+              <tr>
+                <td>Release</td>
+                <td>
+                  Discovery → usability → engineering and policy review →
+                  monitored pilot → staged expansion only when gates pass.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grid2">
+          <div class="card">
+            <h3>Opportunity sizing sandbox</h3>
+            <p class="small">
+              Illustrative assumptions only. Replace with validated inputs
+              before interpreting results.
+            </p>
+            <div class="formgrid">
+              <label
+                >Eligible monthly users<input
+                  id="eligible"
+                  type="number"
+                  min="0"
+                  value="10000" /></label
+              ><label
+                >Problem prevalence (%)<input
+                  id="prevalence"
+                  type="number"
+                  min="0"
+                  max="100"
+                  value="40" /></label
+              ><label
+                >Expected adoption (%)<input
+                  id="adopt"
+                  type="number"
+                  min="0"
+                  max="100"
+                  value="25" /></label
+              ><label
+                >Tasks / adopter / month<input
+                  id="tasks"
+                  type="number"
+                  min="0"
+                  value="4" /></label
+              ><label
+                >Seconds saved / task (assumed)<input
+                  id="saved"
+                  type="number"
+                  min="0"
+                  value="15"
+              /></label>
+            </div>
+            <div class="result" id="opp" aria-live="polite"></div>
+            <p class="small">
+              Eligible × prevalence × adoption × frequency; user time = sessions
+              × seconds / 60. All inputs hypothetical.
+            </p>
+          </div>
+          <div class="card">
+            <h3>A/B sample size sandbox</h3>
+            <p class="small">
+              Approximate equal-arm two-proportion design, two-sided α=0.05, 80%
+              power. Not a production commitment.
+            </p>
+            <div class="formgrid">
+              <label
+                >Baseline rate (%)<input
+                  id="base"
+                  type="number"
+                  min="0.01"
+                  max="99.99"
+                  step="0.1"
+                  value="20" /></label
+              ><label
+                >Minimum lift (percentage points)<input
+                  id="mde"
+                  type="number"
+                  min="0.01"
+                  step="0.1"
+                  value="2" /></label
+              ><label
+                >Missing follow-up (%)<input
+                  id="loss"
+                  type="number"
+                  min="0"
+                  max="99"
+                  value="5"
+              /></label>
+            </div>
+            <div class="result" id="ab" aria-live="polite"></div>
+            <p class="small">
+              Normal approximation, inflated for missing follow-up; confirm with
+              real baseline, clustering and experiment design. Small moderated
+              studies are descriptive only.
+            </p>
+          </div>
+        </div>
+        <p>
+          <a class="btn" href="study.html">Open event-tracked dashboard</a
+          ><a class="btn secondary" href="docs/experiment.md"
+            >Read full research &amp; rollout plan</a
+          >
+        </p>
+      </section>
+      <section class="section" id="deliverables">
+        <h2>Project files</h2>
+        <p>Research, requirements and working demos</p>
+        <a class="btn secondary" href="prototype.html">Interactive prototype</a
+        ><a class="btn secondary" href="study.html">Usability lab</a
+        ><a class="btn secondary" href="discovery.html">Discovery lab</a
+        ><a class="btn secondary" href="docs/research.xlsx">Research workbook</a
+        ><a class="btn secondary" href="docs/requirements.docx">PRD</a
+        ><a class="btn secondary" href="docs/experiment.md">Experiment plan</a
+        ><a class="btn secondary" href="analytics/analytics.sql">SQL queries</a
+        ><a class="btn secondary" href="analytics/analyze.py">Python analysis</a
+        ><a class="btn secondary" href="docs/qa.md">Test report</a>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap small">
+        Anshu Meshram · Independent product management portfolio · Draft for
+        evidence collection · All product marks belong to their respective
+        owners.
+      </div>
+    </footer>
+    <script src="assets/index.js"></script>
+  </body>
+</html>
